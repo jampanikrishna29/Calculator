@@ -5,6 +5,7 @@ print("1. Addition")
 print("2. Subtraction")
 print("3. Multiplication")
 print("4. Division")
+print("5. Square")
 
 choice = input("Enter your choice: ")
 
@@ -24,3 +25,5 @@ elif choice == '4':
         print("Cannot divide by zero")
 else:
     print("Invalid choice")
+    elif choice == '5':
+    print("Square:", a * a)
